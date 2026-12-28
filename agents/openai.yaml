@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex 开发总控"
+  short_description: "先问清需求再设计、开发、测试和发布"
+  default_prompt: "Use $codex-development-orchestrator to interview me first, design the project, build it in verified slices, and document tests, risks, and rollback."
+policy:
+  allow_implicit_invocation: true
